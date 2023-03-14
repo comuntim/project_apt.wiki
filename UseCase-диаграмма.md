@@ -1,1 +1,1 @@
-![Диаграмма](https://ibb.co/d7y0ykX)
+![Диаграмма](https://i.ibb.co/1bxfxRB/UseCase.png)
