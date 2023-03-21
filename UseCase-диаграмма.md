@@ -1,1 +1,1 @@
-![Диаграмма](https://ltdfoto.ru/image/ipp893)
+![Диаграмма](https://ltdfoto.ru/images/2023/03/21/UseCase.png)
