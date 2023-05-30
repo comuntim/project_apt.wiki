@@ -18,7 +18,7 @@
 * [Рамазан](https://github.com/r0ka-op) - разработчик-тестировщик  
 * [Виктор](https://github.com/vikter13) - разработчик  
 * [Тимофей](https://github.com/AlexeevTimofejNikitich) - разработчик  
-* [Илья](https://github.com/AlexeevTimofejNikitich) - профессионально страдает х*йнёй  
+* [Илья](https://github.com/Naytna) - профессионально страдает х*йнёй  
 
 # Use case
 ![Use case](https://github.com/comuntim/project_apt/blob/19ce396619e028456fde7571f4c16cbfcee855d4/src/UseCase.png)
