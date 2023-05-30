@@ -30,7 +30,7 @@
 [Strategia_testirvania.xlsx]()
 
 # Диаграмма структуры репозитория
-![Diagramm](https://i.ibb.co/sHRmdr0/1.jpg)
+![Diagramm](https://i.ibb.co/5BDn00G/3.jpg)
 
 # Диаграмма классов
 [Diagramm]()
