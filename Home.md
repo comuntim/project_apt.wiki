@@ -15,12 +15,13 @@
 Авторизация осуществляется путем ввода вашего логина и пароля.
 
 # Команда проекта:
-[Рамазан](https://github.com/r0ka-op) - разработчик-тестировщик
-[Виктор](https://github.com/vikter13) - разработчик
-[Тимофей](https://github.com/AlexeevTimofejNikitich) - разработчик
-[Илья](https://github.com/AlexeevTimofejNikitich) - профессионально страдает х*йнёй
+* [Рамазан](https://github.com/r0ka-op) - разработчик-тестировщик  
+* [Виктор](https://github.com/vikter13) - разработчик  
+* [Тимофей](https://github.com/AlexeevTimofejNikitich) - разработчик  
+* [Илья](https://github.com/AlexeevTimofejNikitich) - профессионально страдает х*йнёй  
 
-[Use case](https://github.com/comuntim/project_apt/blob/19ce396619e028456fde7571f4c16cbfcee855d4/src/UseCase.png)
+# Use case
+![Use case](https://github.com/comuntim/project_apt/blob/19ce396619e028456fde7571f4c16cbfcee855d4/src/UseCase.png)
 
 # Test Case
 [Test Case.xlsx]()
@@ -29,7 +30,7 @@
 [Strategia_testirvania.xlsx]()
 
 # Диаграмма структуры репозитория
-[Diagramm](https://vk.com/s/v1/doc/cDSGm1u8rSi-WxgkDvbBTL2lNMuG3M5dPYZ9K4ICP5EhCEE4kBk)
+![Diagramm](https://i.ibb.co/0tjWGfw/image.jpg)
 
 # Диаграмма классов
 [Diagramm]()
