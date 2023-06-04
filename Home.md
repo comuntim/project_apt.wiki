@@ -23,10 +23,7 @@
 # Use case
 ![Use case](https://github.com/comuntim/project_apt/blob/19ce396619e028456fde7571f4c16cbfcee855d4/src/UseCase.png)
 
-# Test Case
-[Test Case.xlsx]()
-
-# Тестирование
+# Стратегия тестирования приложения
 [Стратегия тестирования](https://docs.google.com/spreadsheets/d/119hLbSA6TLQ786-czeWaSu1_NZfJde8L_rlt1MFbBfA/edit#gid=0)
 
 # Диаграмма структуры репозитория
