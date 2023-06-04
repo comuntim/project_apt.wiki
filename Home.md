@@ -14,10 +14,10 @@
 # Авторизация
 Авторизация осуществляется путем ввода вашего логина и пароля.
 
-# Команда проекта:
+# Распределение ролей в команде проекта
 * [Рамазан](https://github.com/r0ka-op) - разработчик-тестировщик  
-* [Виктор](https://github.com/vikter13) - разработчик  
-* [Тимофей](https://github.com/AlexeevTimofejNikitich) - разработчик  
+* [Виктор](https://github.com/vikter13) - разработчик-администратор  
+* [Тимофей](https://github.com/AlexeevTimofejNikitich) - разработчик-руководитель  
 
 # Use case
 ![Use case](https://github.com/comuntim/project_apt/blob/19ce396619e028456fde7571f4c16cbfcee855d4/src/UseCase.png)
