@@ -26,6 +26,9 @@
 # Стратегия тестирования приложения
 [Стратегия тестирования](https://docs.google.com/spreadsheets/d/119hLbSA6TLQ786-czeWaSu1_NZfJde8L_rlt1MFbBfA/edit#gid=0)
 
+# Спецификация и требования
+[спецификация и требования](https://github.com/comuntim/project_apt/blob/main/%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%90%D0%9B_%D0%A2%D0%9D_%D0%9D%D0%92.docx)
+
 # Диаграмма структуры репозитория
 ![Diagramm](https://i.ibb.co/5BDn00G/3.jpg)
 
