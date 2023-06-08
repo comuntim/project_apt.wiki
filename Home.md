@@ -33,4 +33,4 @@
 ![Diagramm](https://i.ibb.co/5BDn00G/3.jpg)
 
 # Диаграмма классов
-[Diagramm]()
+![Diagramm](https://i.ibb.co/3yprWDZ/179010781-d33ae0cc-b34e-4f7a-bd7d-e97525e44443.jpg)
